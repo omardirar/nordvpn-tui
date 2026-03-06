@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nordtui"
+version = "0.1.0"
+description = "LazyVPN-like NordVPN Textual UI for Arch/Omarchy"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "nordtui" }]
+dependencies = [
+  "textual>=0.58.1",
+  "rich>=13.7.0",
+]
+
+[project.scripts]
+nordtui = "nordtui.main:main"
+nordtui-waybar = "nordtui.main:waybar_main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"nordtui.ui" = ["*.tcss"]

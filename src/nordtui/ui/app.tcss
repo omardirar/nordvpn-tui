@@ -1,0 +1,273 @@
+Screen {
+  background: #2f3541;
+  color: #ECEFF4;
+  padding: 0;
+}
+
+Horizontal,
+Vertical,
+Container,
+Static,
+Label {
+  background: #2f3541;
+}
+
+#root {
+  height: 1fr;
+  background: #2f3541;
+  margin: 0;
+  padding: 0;
+}
+
+.block {
+  border: solid #464b54;
+  background: #2f3541;
+}
+
+#top-panel {
+  height: 15;
+  margin: 0;
+  padding: 0;
+}
+
+#status-col {
+  width: 2fr;
+  padding: 1 1;
+  border-right: solid #464b54;
+}
+
+#actions-col {
+  width: 22;
+  padding: 1 1;
+  border-right: solid #464b54;
+}
+
+#actions-col Button {
+  width: 100%;
+  height: 3;
+  margin-bottom: 1;
+}
+
+#actions-col Button:last-child {
+  margin-bottom: 0;
+}
+
+#checks-col {
+  width: 1fr;
+  padding: 1 1;
+}
+
+.hero-title {
+  text-style: bold;
+  color: #80a1c0;
+}
+
+.muted {
+  color: #D8DEE9;
+}
+
+.section-title {
+  text-style: bold;
+  color: #80a1c0;
+  margin-bottom: 1;
+}
+
+#bottom-panel {
+  height: 1fr;
+  margin-top: 0;
+  padding: 0;
+}
+
+#tab-bar {
+  height: 3;
+  border: none;
+  align-vertical: middle;
+  background: #2f3541;
+  padding: 0 1;
+}
+
+.tab-btn {
+  width: 1fr;
+  height: 3;
+  border: none;
+  background: transparent;
+  margin-right: 1;
+  padding: 0;
+  text-style: none;
+  color: #ECEFF4;
+  content-align: center middle;
+  overflow: hidden;
+}
+
+#tab-bar .tab-btn,
+#tab-bar .tab-btn:focus,
+#tab-bar .tab-btn:hover,
+#tab-bar .tab-btn.-hover,
+#tab-bar .tab-btn.-hovered,
+#tab-bar .tab-btn.-active,
+#tab-bar .tab-btn.tab-open {
+  border: none;
+  border-top: none;
+  border-bottom: none;
+}
+
+.tab-btn.-active {
+  border: none;
+  background: transparent;
+  color: #ECEFF4;
+  text-style: none;
+}
+
+.tab-btn.tab-open {
+  border: none;
+  background: transparent;
+  color: #80a1c0;
+  text-style: bold;
+}
+
+.tab-btn:last-child {
+  margin-right: 0;
+}
+
+.tab-view {
+  height: 1fr;
+  padding: 1;
+  background: #2f3541;
+}
+
+#location-grid {
+  height: 1fr;
+}
+
+.location-col {
+  width: 1fr;
+  padding-right: 1;
+}
+
+.location-col:last-child {
+  padding-right: 0;
+}
+
+#cities-placeholder {
+  color: #6B7280;
+  padding: 0 1;
+}
+
+.actions {
+  height: auto;
+  margin-bottom: 1;
+}
+
+.center-row {
+  height: 3;
+  align-horizontal: center;
+}
+
+.center-row Button {
+  width: 24;
+}
+
+ListView {
+  height: 1fr;
+  border: solid #464b54;
+  background: transparent;
+}
+
+ListItem {
+  height: 1;
+  background: transparent;
+}
+
+ListItem.-highlight {
+  background: transparent;
+}
+
+ListItem.-hover {
+  background: transparent;
+}
+
+ListItem.-hovered {
+  background: transparent;
+}
+
+ListItem:hover {
+  background: transparent;
+}
+
+ListItem > Label {
+  text-wrap: nowrap;
+  background: transparent;
+  text-style: none;
+}
+
+ListItem.-highlight > Label,
+ListItem.-hover > Label,
+ListItem.-hovered > Label,
+ListItem:hover > Label {
+  background: transparent;
+  color: #80a1c0;
+}
+
+.selected-location-row {
+  background: #474c55;
+}
+
+.selected-location-row > Label {
+  background: #474c55;
+  color: #ECEFF4;
+}
+
+.selected-recent-row {
+  background: #474c55;
+}
+
+.selected-recent-row > Label {
+  background: #474c55;
+  color: #ECEFF4;
+}
+
+#logs {
+  height: 1fr;
+  border: solid #464b54;
+  background: #2f3541;
+}
+
+Button,
+Button:focus,
+Button:hover,
+Button.-hover,
+Button.-hovered,
+Button.-active,
+Button.-default,
+Button.-primary,
+Button.-success,
+Button.-warning,
+Button.-error {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-style: none;
+  color: #ECEFF4;
+  content-align: center middle;
+  overflow: hidden;
+}
+
+#root Button > .button--icon,
+#root Button.-active > .button--icon,
+#root .tab-btn > .button--icon,
+#root .tab-btn.-active > .button--icon {
+  background: transparent;
+  color: #ECEFF4;
+}
+
+Button:disabled {
+  color: #6B7280;
+  border: none;
+  text-style: none;
+}
+
+#root Button:disabled > Label,
+#root Button:disabled > .button--label {
+  color: #6B7280;
+  text-style: none;
+}

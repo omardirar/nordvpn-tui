@@ -1,0 +1,3 @@
+[console_scripts]
+nordtui = nordtui.main:main
+nordtui-waybar = nordtui.main:waybar_main
